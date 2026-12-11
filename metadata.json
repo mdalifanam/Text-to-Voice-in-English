@@ -1,0 +1,6 @@
+{
+  "name": "Kontho Studio",
+  "description": "Expressive Bengali male voiceover studio with natural crazy-energetic storytelling delivery, live waveform playback, and WAV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
